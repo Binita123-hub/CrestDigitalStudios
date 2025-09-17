@@ -73,24 +73,107 @@
 
 body {
   font-size: 16px;
-  font-family: "Poppins", sans-serif;
-  font-weight: 400; }
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  color: #675858; }
 
 .container {
   width: 100%;
-  max-width: 1145px;
+  max-width: 1272px;
+  margin: 0 auto; }
+
+.container-sm {
+  width: 100%;
+  max-width: 1144px;
   margin: 0 auto; }
 
 .btn {
-  font-size: 14px;
+  font-size: 16px;
   color: #ffffff;
   border-radius: 4px;
   font-weight: 500;
   padding: 10px 16px;
   display: inline-block;
-  cursor: pointer; }
+  cursor: pointer;
+  background-color: #44C8F5; }
+  .btn.btn-info {
+    background-color: transparent; }
 
 :focus-visible {
   outline: none; }
+
+.text-cnt {
+  font-weight: 500;
+  line-height: 26px; }
+  .text-cnt h2 {
+    color: #3A58A2;
+    font-weight: 600;
+    margin-bottom: 46px; }
+  .text-cnt .text-clr {
+    color: #44C8F5; }
+
+#slick .slick-initialized .slick-slide {
+  display: block; }
+
+#slick .slick-slider.slick-initialized {
+  position: relative; }
+
+#slick .slick-list.draggable {
+  overflow: hidden; }
+
+#slick .slick-slider .element {
+  margin: 0px 5px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center; }
+
+#slick .slick-slider .slick-disabled {
+  opacity: 0;
+  pointer-events: none; }
+
+#slick .slick-slide {
+  display: none;
+  float: left;
+  height: 100%;
+  min-height: 1px; }
+
+#slick .slick-next {
+  right: 0;
+  background-color: #44C8F5 !important; }
+
+#slick .slick-prev {
+  left: 0; }
+
+#slick .slick-prev,
+#slick .slick-next {
+  height: 38px;
+  width: 38px;
+  background-color: #383938;
+  border-radius: 4px;
+  font-size: 0;
+  position: absolute;
+  top: 0;
+  z-index: 9; }
+
+#slick .slick-prev::before,
+#slick .slick-next::before {
+  position: absolute;
+  height: 17px;
+  width: 10px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); }
+
+#slick .slick-next::before {
+  content: url(../../images/Vector-next-arrow.png); }
+
+#slick .slick-prev::before {
+  content: url(../../images/Vector-preview-arrow.png); }
 
 /*# sourceMappingURL=index.css.map */
